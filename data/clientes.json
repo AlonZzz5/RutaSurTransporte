@@ -1,0 +1,42 @@
+[
+    {
+        "id_cliente": 1,
+        "rut": "19.845.231-4",
+        "nombres": "Camila Andrea",
+        "apellido_paterno": "Soto",
+        "apellido_materno": "Muñoz",
+        "contacto": "+56981234567"
+    },
+    {
+        "id_cliente": 2,
+        "rut": "20.112.987-K",
+        "nombres": "Matías Ignacio",
+        "apellido_paterno": "Rojas",
+        "apellido_materno": "Valdés",
+        "contacto": "matias.rojas@correo.cl"
+    },
+    {
+        "id_cliente": 3,
+        "rut": "18.432.654-2",
+        "nombres": "Valentina Paz",
+        "apellido_paterno": "Contreras",
+        "apellido_materno": "Pino",
+        "contacto": "+56976543210"
+    },
+    {
+        "id_cliente": 4,
+        "rut": "21.009.441-7",
+        "nombres": "Diego Alonso",
+        "apellido_paterno": "Araya",
+        "apellido_materno": "Silva",
+        "contacto": "diego.araya@correo.cl"
+    },
+    {
+        "id_cliente": 5,
+        "rut": "2222",
+        "nombres": "pepe",
+        "apellido_paterno": "pepe",
+        "apellido_materno": "pepe",
+        "contacto": "3525"
+    }
+]

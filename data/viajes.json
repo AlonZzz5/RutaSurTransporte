@@ -1,0 +1,4 @@
+[
+{"id_viaje": 1, "id_bus": 1, "fecha": "2026-12-05", "hora": "08:30", "id_origen": 1, "id_destino": 6, "tarifa_base": 10000},
+{"id_viaje": 2, "id_bus": 2, "fecha": "2026-12-05", "hora": "15:00", "id_origen": 6, "id_destino": 1, "tarifa_base": 10000}
+]

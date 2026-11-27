@@ -1,0 +1,4 @@
+[
+{"id_bus": 1, "patente": "KLRT-45", "capacidad": 40, "estado": "Disponible"},
+{"id_bus": 2, "patente": "PWSX-88", "capacidad": 32, "estado": "Disponible"}
+]
